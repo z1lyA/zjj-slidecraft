@@ -30,7 +30,7 @@ zjj-slidecraft/
 将本仓库克隆到你的全局 Skills 目录（支持 Antigravity / Claude Code / Codex 等支持 Agent Skills 的工具）：
 
 ```bash
-git clone https://github.com/Zipeter/zjj-slidecraft.git ~/.agents/skills/zjj-slidecraft
+git clone https://github.com/z1lyA/zjj-slidecraft.git ~/.agents/skills/zjj-slidecraft
 ```
 
 安装后，在任意新对话中只需说：
